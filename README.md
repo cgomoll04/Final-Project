@@ -74,7 +74,7 @@ USFS Region 01. (2018, July). EDW Counties. ArcGIS. https://www.arcgis.com/home/
 
 <h3> Setup </h3>
 
-* Download Final.ipynb, All\_Indiana\_Counties.geojson, analysis\_functions.py, and data\_functions.py in the same folder (note: It may be beneficial to upload the folder to the Purdue RCAC Scholar cluster)
+* Download Final.ipynb, All\_Indiana\_Counties.geojson, analysis\_functions.py, and data\_functions.py in the same folder (note: It may be beneficial to upload the folder to the Purdue RCAC Scholar cluster, this has been found to be the best way to run the notebook. To do this, download the listed files, organize them in one folder, go to the Purdue RCAC Scholar https://www.rcac.purdue.edu/compute/scholar, launch the gateway, start an interactive jupter notebook session, upload all the files in the folder, and run the notebook. This can be done using the Python 3 (ipykernel), the modules needed can be imported using the commented pip install command)
 * Install the modules in Final.ipynb
 * Set up a Google Earth Engine account and create a project (note: a free GEE project can be created)
 * Authenticate the notebook and connect it to the project
