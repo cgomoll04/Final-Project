@@ -8,7 +8,7 @@ Final project for EAPS507. The project is focused on analyzing the relationship 
 
 
 
-What, if any, correlation is there between cultivated crop land and developed land throughout counties in Indiana from 1985 - 2025?
+What, if any, correlation is there between cultivated crop land and forest land throughout counties in Indiana from 1985 - 2025?
 
 
 
