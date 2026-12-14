@@ -1,10 +1,10 @@
-# Final-Project
+<h1> Final-Project </h1>
 
 Final project for EAPS507. The project is focused on analyzing the relationship between agriculture and forest land use in Indiana.
 
 
 
-\##### Research Question:
+<h3> Research Question: </h3>
 
 
 
@@ -16,7 +16,7 @@ Agriculture and forestry both play an important role in the economy of Indiana. 
 
 
 
-\#### Data Sources:
+<h3> Data Sources: </h3>
 
 
 
@@ -28,7 +28,7 @@ In addition to the NLCD Land Cover dataset, the dataset "EDW Counties for the Un
 
 
 
-\##### References
+<h3> References </h3>
 
 
 
@@ -72,7 +72,7 @@ USFS Region 01. (2018, July). EDW Counties. ArcGIS. https://www.arcgis.com/home/
 
 
 
-<h3> Setup <h3>
+<h3> Setup </h3>
 
 * Download Final.ipynb, All\_Indiana\_Counties.geojson, analysis\_functions.py, and data\_functions.py in the same folder (note: It may be beneficial to upload the folder to the Purdue RCAC Scholar cluster)
 * Install the modules in Final.ipynb
@@ -82,7 +82,7 @@ USFS Region 01. (2018, July). EDW Counties. ArcGIS. https://www.arcgis.com/home/
 
 
 
-\#### Folders
+<h3> Folders </h3>
 
 
 
