@@ -52,7 +52,7 @@ Pacific Northwest Research Statement, Alig, R. J., Plantinga, A. J., Haim, D., \
 
 
 
-Roy, S. (2026, August 17). Annual NLCD land cover dataset. awesome-gee-community-catalog. https://gee-community-catalog.org/projects/annual\_nlcd/  
+Roy, S. (2026, August 17). Annual NLCD land cover dataset. awesome-gee-community-catalog. https://gee-community-catalog.org/projects/annual\_nlcd/
 
 
 
@@ -64,18 +64,18 @@ Roy, S., Majumdar, S., \& Swetnam, T. L. (2026). \*A community data commons for 
 
 
 
-United States Geological Survey. (2024, September 26). \*Annual national land cover database\*. USGS. https://www.usgs.gov/centers/eros/science/annual-national-land-coverdatabase#overview  
+United States Geological Survey. (2024, September 26). \*Annual national land cover database\*. USGS. https://www.usgs.gov/centers/eros/science/annual-national-land-coverdatabase#overview
 
 
 
-USFS Region 01. (2018, July). EDW Counties. ArcGIS. https://www.arcgis.com/home/item.html?id=2c9fde94481d4e7ba68724761672fd6f#overview 
+USFS Region 01. (2018, July). EDW Counties. ArcGIS. https://www.arcgis.com/home/item.html?id=2c9fde94481d4e7ba68724761672fd6f#overview
 
 
 
-\#### Setup
+<h3> Setup <h3>
 
 * Download Final.ipynb, All\_Indiana\_Counties.geojson, analysis\_functions.py, and data\_functions.py in the same folder (note: It may be beneficial to upload the folder to the Purdue RCAC Scholar cluster)
-* Install the modules in Final.ipynb 
+* Install the modules in Final.ipynb
 * Set up a Google Earth Engine account and create a project (note: a free GEE project can be created)
 * Authenticate the notebook and connect it to the project
 * Run through the cells in the Final.ipynb notebook, the only manual input required is the selection of the county to analyze
@@ -92,7 +92,7 @@ data
 
 
 
-Figures 
+Figures
 
 * Contains the Observed Y vs. Observed X plot with SLR model, the Residual vs. Observed X plot, and the Change in NLCD Land Cover classes Bar Chart
 
